@@ -10,7 +10,7 @@
 git clone git@github.com:uxap/parse-dashboard.git
 cd parse-dashboard
 npm install
-
+```
 
 ### Up and run
 `npm start`
